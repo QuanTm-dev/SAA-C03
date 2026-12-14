@@ -1,14 +1,29 @@
 # CloudFormation Custom Resources
 
-- Custom resources let CloudFormation execute custom logic during stack operations. They’re used when you need functionality not natively supported by CloudFormation or when extra provisioning/configuration steps are required.
-- Examples:
-  - Populate an S3 bucket during stack creation.
-  - Call an external API and use the returned data in your template.
-  - Manage third‑party resources or perform cleanup on deletion.
-- How it works:
-  - You declare a custom resource and provide a service token (an endpoint of sort).
-  - CloudFormation sends **Create**, **Update**, and **Delete** events to the endpoint.
-  - The endpoint handler performs the required logic and sends a response back to CloudFormation The response may include **Data** attributes that can be referenced via `!GetAtt`.
-- The endpoint can be implemented using:
-  - AWS Lambda
-  - Amazon SNS topic
+## Purpose
+
+- Run custom logic during CloudFormation stack operations
+- Used for functionality CloudFormation doesn't natively support
+- Used when extra provisioning or configuration steps are required
+
+## Example Use cases
+
+- Populate an S3 bucket during stack creation
+- Call an external API and use the returned data in the template
+- Manage third-party resources
+- Perform cleanup on deletion
+
+## How it works
+
+- Declare the custom resource in the template and provide a service token
+- Service token is the ARN of the endpoint that receives requests
+- CloudFormation sends Create, Update, and Delete events to the endpoint
+- Endpoint handler performs the required logic
+- Handler sends a response back to CloudFormation
+- Response may include Data attributes
+- Reference returned Data attributes in the template with `!GetAtt`
+
+## Endpoint implementations
+
+- AWS Lambda function
+- Amazon SNS topic

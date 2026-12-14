@@ -3,7 +3,7 @@
 ## Core Concepts
 
 - A mapping typically has a top-level key and then a second-level key, such as Region -> Environment -> Value.
-- Use Fn::FindInMap to extract the value from the mapping at runtime.
+- Use Fn::FindInMap to extract the value from the mapping when the stack is created or updated
 
 ## Example
 

@@ -1,75 +1,98 @@
 # DynamoDB - Operations, Consistency and Performance
 
-## Reading and Writing Data
+## Capacity modes
 
 - There are 2 different capacity modes in DynamoDB. Check the [DynamoDB Architecture](01-dynamodb-architecture.md) page for more details.
 
 ### On-demand capacity mode
 
-- Use On-demand capacity mode if you have unpredictable workloads or want to minimize administrative overhead.
-- This is 5 times more expensive than provisioned capacity mode.
-- Pay a price per million Read or Write units.
+- Suited to unpredictable workloads
+- Suited to minimizing administrative overhead
+- More expensive than provisioned capacity mode
+- Priced per million read or write request units
 
 ### Provisioned capacity mode
 
-- Use Provisioned capacity mode if you have predictable workloads and want to save money.
-- Every operation consumes at least 1 RCU/WCU. It rounds up to 1 RCU/WCU if the item size is less than the minimum size (1 KB for WCU and 4 KB for RCU).
-- Every single table has a WCU and RCU burst pool. When you exceed the provisioned capacity, DynamoDB will use the burst pool to handle the excess traffic. If the burst pool is exhausted, DynamoDB will throttle your requests. The burst pool has 300 seconds of capacity.
+- Suited to predictable workloads
+- Saves money compared to on-demand capacity mode
+- Every operation consumes at least 1 RCU/WCU
+- Item sizes below the minimum round up to it: 1 KB for WCU, 4 KB for RCU
+- Every table has a WCU and RCU burst pool
+- Traffic exceeding provisioned capacity draws on the burst pool
+- Requests are throttled once the burst pool is exhausted
+- The burst pool holds 300 seconds of capacity
 
 ## Query
 
-- Query requires a Partition Key and optionally a Sort Key condition (exact value or range).
-- DynamoDB reads all items that match the **key condition**; RCU cost is based on the size of all those items.
-- FilterExpression removes items from the results **after** reading, but **does not reduce** capacity consumed.
+- Requires a partition key
+- Optionally accepts a sort key condition (exact value or range)
+- Reads all items that match the **key condition**
+- RCU cost is based on the total size of all items read
+- FilterExpression removes items from the results **after** reading
+- FilterExpression **does not reduce** capacity consumed
 
 ## Scan
 
-- Scan reads the entire table item by item.
-- Capacity is charged for **every item scanned**, even if you return only a subset.
+- Reads the entire table item by item
+- Capacity is charged for **every item scanned**
+- Capacity is charged even when only a subset is returned
 
-## Replication Process
+## Replication
 
-- In DynamoDB, there is 1 leader node and multiple follower nodes.
-- The leader node can handle both reads and writes, while follower nodes can only handle reads.
+- A DynamoDB table has 1 leader node and 3 follower nodes
+- The leader node handles both reads and writes
+- Follower nodes handle reads only
 - The replication process is as follows:
 
 1. Leader node receives all writes
-2. Leader confirms write completion
-3. Leader replicates data to follower nodes (usually within milliseconds, assuming no faults). This is an asynchronous process, so follower nodes may not have the latest data immediately after a write operation.
+2. The leader confirms write completion once 2 of the 3 follower nodes confirm
+3. The leader then replicates the data to the last follower node.
 
-## Consistency Models
+- Replication to followers is asynchronous
+- Replication usually completes within milliseconds, assuming no faults
+- Followers may not have the latest data immediately after a write
 
-- There are 2 consistency models in DynamoDB: Eventually Consistent and Strongly Consistent.
+## Consistency models
+
+- DynamoDB has 2 consistency models: Eventually Consistent and Strongly Consistent
 
 ### Eventually Consistent
 
 - Easier to implement
 - Scales better
 - Lower cost
-- Reads from any node → risk of stale data if replication not complete
+- Reads from any node
+- Risk of stale data if replication is not complete
 - Suitable when stale data is acceptable (e.g., social media feeds, product catalogs)
 
 ### Strongly Consistent
 
 - More costly
 - Less scalable
-- Guarantees that reads always return the latest data
-- Reads always from leader node
+- Guarantees reads always return the latest data
+- Reads always come from the leader node
 - Suitable when stale data is not acceptable (e.g., financial transactions, inventory management)
 
-## WCU (Write Capacity Units) Calculation
+## Capacity calculations
 
-- Requirement: 10 items/second, average item size = 2.5 KB
+### WCU (Write Capacity Units)
+
+- Example requirement: 10 items/second, average item size 2.5 KB
 - Step 1. Divide item size by 1 KB → \(2.5 / 1 = 2.5\)
 - Step 2. Round up → 3 WCU per item
 - Step 3. Multiply by items per second → \(3 \times 10 = 30\) WCU
 
-## RCU (Read Capacity Units) Calculation
+### RCU (Read Capacity Units)
 
-- Requirement: 10 items/second, average size = 2.5 KB
+- Example requirement: 10 items/second, average item size 2.5 KB
 - Step 1. Divide item size by 4 KB → \(2.5 / 4 = 0.625\)
 - Step 2. Round up → 1 RCU per item (strongly consistent)
 - Step 3. Multiply by items per second → \(1 \times 10 = 10\) RCU (strongly consistent)
 - Step 4. For eventual consistency, divide by 2 → \(10 / 2 = 5\) RCU
 
-> Note: You need to round up the RCU/WCU per item because DynamoDB rounds up to the nearest whole number during cost calculation. For example, if you have an item that is 2.5 KB, it will consume 3 WCU for writes and 1 RCU for reads (strongly consistent) or 0.5 RCU (eventually consistent), which rounds up to 1 RCU.
+### Rounding Note
+
+- RCU/WCU per item is rounded up because DynamoDB rounds up to the nearest whole number during cost calculation
+- A 2.5 KB item consumes 3 WCU for writes
+- A 2.5 KB item consumes 1 RCU for strongly consistent reads
+- A 2.5 KB item consumes 0.5 RCU for eventually consistent reads, which rounds up to 1 RCU

@@ -1,20 +1,35 @@
 # Amazon Athena
 
-- Amazon Athena is a querying service that allows you to query data from S3 and other data sources using standard SQL.
-- Athena is serverless.
-- You pay only for the data consumed by your queries.
-- Athena natively supports S3 as a data source.
-- Athena uses schema-on-read: you define a schema, and every query passes the raw data through that schema. The schema behaves like a transformation pipeline, converting raw data into a table‑like view without altering the original data. These 'virtual tables' then can be queried using standard SQL.
-- Outputs can be sent to other AWS services.
+## Overview
 
-## Integrate with other data sources
+- Querying service that uses standard SQL to query data in S3 and other data sources
+- Serverless
+- Natively supports S3 as a data source
 
-- Athena Federated Query lets Athena query data from other sources.
+## Pricing
+
+- You pay only for the data scanned by your queries
+
+## Schema-on-read
+
+- You define a schema, and every query passes the raw data through it
+- The schema acts like a transformation pipeline, converting raw data into a table-like view
+- The original data is never altered
+- The resulting virtual tables are queried using standard SQL
+
+## Query output
+
+- Query results are written to S3
+- Other AWS services consume the results from S3
+
+## Athena Federated Query
+
+- Lets Athena query data from sources other than S3
 - How it works: Athena Federated Query uses data source connectors that run on AWS Lambda to translate the data from the source into a table-like format that Athena can query.
 
-## When to use Amazon Athena
+## When to use Athena
 
-- When you want to query data without modifying the original data.
-- Suitable for ad-hoc/occasional queries.
-- Query AWS Service Logs.
-- Query data with AWS Glue Data Catalog.
+- Querying data without modifying the original data
+- Ad-hoc or occasional queries
+- Querying AWS service logs
+- Querying data with the AWS Glue Data Catalog

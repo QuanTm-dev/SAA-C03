@@ -115,6 +115,6 @@ Resources:
 ```yaml
 Outputs:
   SubnetCidr:
-    Value: !Select [0, !Cidr ["10.0.0.0/16", 4, 8]] # Parameters are CIDR block, number of subnet, subnet size.
+    Value: !Select [0, !Cidr ["10.0.0.0/16", 4, 8]] # Parameters are CIDR block, number of subnet, subnet bits (in this case, add 8 bits to /16).
     # Produces "10.0.0.0/24" (first subnet)
 ```

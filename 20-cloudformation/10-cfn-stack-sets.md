@@ -1,23 +1,45 @@
-# CloudFormation Stack Sets
+# CloudFormation StackSets
 
-- StackSets are a feature of CloudFormation allowing infrastructure to be deployed and managed across multiple regions and multiple accounts from a single location.
+## Overview
 
-## Core Concepts
+- CloudFormation feature for deploying and managing infrastructure across multiple regions and multiple accounts from a single location
 
-- StackSet: Container for Stack Instances.
-- Stack Instance: Container for a stack in a specific account and region.
-- Admin Account: The account that creates and manages the StackSet.
-- Target Account: The account where the stack instance and the stack itself are deployed.
-- Each stack belongs to an account and a region.
-- StackSet assumes self-managed role or service-managed role to deploy stack instances in target accounts.
-- Self-managed role is created manually by the users in the target accounts.
-- Service-managed role is service-linked role created automatically by CloudFormation in the target accounts.
-- Concurrent Account: The maximum number of accounts that can be deployed to at the same time. For example, if you have 100 accounts and set the concurrent account limit to 10, CloudFormation will deploy to 10 accounts at a time until all 100 accounts are deployed.
-- Failure Tolerance: The maximum number of accounts that can fail during deployment before CloudFormation stops the deployment.
-- Retain Stack: If set to true, removing a stack instance from a StackSet will not delete the stack in the target account.
+## Core concepts
 
-## When to Use StackSets
+- StackSet: container for stack instances
+- Stack instance: reference to a stack in a target account and Region
+- Each stack belongs to one account and one region
 
-- Enable AWS Config accross a large number of accounts.
-- Create AWS Config rules like MFA, EBS encryption, etc. across multiple accounts and regions.
-- Create IAM roles for cross-account access across multiple accounts.
+## Accounts
+
+- Admin account: the account that creates and manages the StackSet
+- Target account: the account where the stack instance and the stack itself are deployed
+
+## Permissions
+
+- A StackSet assumes a self-managed or service-managed role to deploy stack instances in target accounts
+
+### Self-managed role
+
+- Created manually by users in the target accounts
+
+### Service-managed role
+
+- Service-managed role is a service-linked role
+- Created automatically by CloudFormation in the target accounts
+
+## Deployment controls
+
+- Concurrent accounts: maximum number of accounts deployed to at the same time
+  - Example: 100 accounts with a limit of 10 deploys 10 at a time until all 100 are done
+- Failure tolerance: maximum number of accounts that can fail before CloudFormation stops the deployment
+
+## Stack retention
+
+- Retain Stack: when set to true, removing a stack instance from a StackSet does not delete the stack in the target account
+
+## Use cases
+
+- Enable AWS Config across a large number of accounts
+- Create AWS Config rules (e.g. MFA, EBS encryption) across multiple accounts and regions
+- Create IAM roles for cross-account access across multiple accounts

@@ -1,11 +1,26 @@
-# DynamoDB - Global Tables
+# DynamoDB Global Tables
 
-- DynamoDB Global Tables provides multi-master global replication of DynamoDB tables.
-- All tables in a global table can both be read and written to.
-- Tables are created in multiple AWS regions and added to the same global table.
-- Last writer wins is used to resolve conflicts when multiple writes occur to the same item in different regions.
-- Replication is asynchronous, generally takes less than a second to complete.
-- Consistency: Strong consistent reads can be performed in the region where the write occurred, but for other regions, it's always eventual consistent.
-- Benefits:
-  - Provide global high availability
-  - Improve global performance of applications
+## Overview
+
+- Provides multi-master global replication of DynamoDB tables
+- Tables are created in multiple AWS Regions and added to the same global table
+- All tables in a global table can be both read and written to
+
+## Replication
+
+- By default, replication is asynchronous
+- Generally completes in less than a second
+
+## Conflict resolution
+
+- By default, last writer wins resolves conflicts when the same item is written in different Regions
+
+## Read consistency
+
+- Strongly consistent reads work in the Region where the write occurred
+- By default, reads in all other Regions are always eventually consistent
+
+## Benefits
+
+- Provides global high availability
+- Improves global performance of applications

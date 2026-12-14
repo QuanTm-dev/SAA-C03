@@ -1,26 +1,34 @@
-# Elasticache
+# ElastiCache
 
-- Elasticache is a managed in-memory cache service.
-- Support Redis and Memcached.
-- When to use Elasticache:
-  - Used to cache data for read heavy workloads with low latency requirements.
-  - Used to store session data for stateless applications.
-- Benefits of using Elasticache:
-  - Reduce database load, allows cost savings of the database.
-  - Improve application performance.
+## Overview
+
+- Managed in-memory cache service
+- Supports Redis and Memcached
+
+## Use cases
+
+- Caches data for read-heavy workloads with low latency requirements
+- Stores session data for stateless applications
+
+## Benefits
+
+- Reduces database load
+- Allows cost savings on the database
+- Improves application performance
 
 ## Memcached vs Redis
 
 ### Memcached
 
-- Only support simple data structure.
-- No replication.
-- No backup.
-- Support multi-threading, which can improve performance for read-heavy workloads.
+- Supports only simple data structures
+- No replication
+- No backup
+- Supports multi-threading
+  - Can improve performance for read-heavy workloads
 
 ### Redis
 
-- Support complex data structure.
-- Support multi-AZ replication.
-- Support backup and restore.
-- Support transactions.
+- Supports complex data structures
+- Supports Multi-AZ replication
+- Supports backup and restore
+- Supports transactions

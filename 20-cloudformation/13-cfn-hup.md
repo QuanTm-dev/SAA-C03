@@ -1,6 +1,17 @@
 # CloudFormation cfn-hup
 
-- Problem: cfn-init only runs once on instance launch. If you update your CloudFormation stack, and update the resource metadata, cfn-init will not run again.
-- This is where cfn-hup comes in. It is a daemon that runs on the instance and checks for changes to the metadata. If it detects a change, it will run configurable actions, such as running cfn-init again.
+## The problem: cfn-init runs only once
+
+- cfn-init runs only once, at instance launch
+- Updating the CloudFormation stack and the resource metadata does not cause cfn-init to run again
+
+## What cfn-hup does
+
+- Daemon that runs on the instance
+- Periodically checks the resource metadata for changes
+- Runs configurable actions when it detects a change
+- A common action is re-running cfn-init
+
+## Setup requirements
+
 - cfn-hup needs to be installed and configured on the instance.
-- cfn-hup periodically checks the metadata for changes.

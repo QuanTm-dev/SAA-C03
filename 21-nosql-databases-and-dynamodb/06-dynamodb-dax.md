@@ -1,10 +1,18 @@
-# DynamoDB - Accelerator (DAX)s
+# DynamoDB Accelerator (DAX)
 
-- DynamoDB Accelerator (DAX) is an in-memory cache designed specifically for DynamoDB
+## Overview
+
+- In-memory cache designed specifically for DynamoDB
+- Provides much faster reads
+- Reduces DynamoDB costs
+- Can scale up or scale out
 
 ## Traditional Cache vs DAX
 
-- DAX abtracts away the caching logic from the application code, reduces the code complexity. For example:
+- DAX abstracts caching logic away from the application code
+- Reduces application code complexity
+
+### Traditional cache (Redis)
 
 ```ts
 // Traditional cache (Redis or in‑memory)
@@ -40,53 +48,69 @@ async function getUser(userId) {
 }
 ```
 
-```ts
+### With DAX
+
+```js
 // With DAX
 const AmazonDaxClient = require("amazon-dax-client");
-const { DynamoDBClient, GetItemCommand } = require("@aws-sdk/client-dynamodb");
+const AWS = require("aws-sdk");
 
-// DAX endpoint
+// DAX cluster endpoint
 const dax = new AmazonDaxClient({
   endpoints: ["my-dax-cluster.abc123.clustercfg.dax.use1.amazonaws.com:8111"],
   region: "us-east-1",
 });
 
-// Drop-in replacement for DynamoDBClient
-const dynamo = new DynamoDBClient({ region: "us-east-1", endpoint: dax });
+// Pass the DAX client as the service; the DocumentClient API is unchanged
+const dynamo = new AWS.DynamoDB.DocumentClient({ service: dax });
 
 async function getUser(userId) {
-  const result = await dynamo.send(
-    new GetItemCommand({
-      TableName: "Users",
-      Key: { userId: { S: userId } },
-    }),
-  );
+  const result = await dynamo
+    .get({ TableName: "Users", Key: { userId } })
+    .promise();
 
   return result.Item;
 }
 ```
 
-## DAX Architecture
+## Architecture
 
-- DAX is deployed to multiple Availability Zones (AZs) within a VPC.
-- There is 1 primary node and multiple read replicas. The primary node handles writes and propagates changes to the read replicas. Each node runs on different AZs.
-- Item cache hold results of GetItem, BatchGetItem. You must specify the items partition or sort key.
-- Query cache holds results of Query and Scan operations. Parameters used in the query are stored as cache key.
-- DAX is accessed via an endpoint.
-- DAX uses a write-through caching strategy. Data is written to DynamoDB and then to the cache.
-- If a cache miss occurs, DAX fetches the data from DynamoDB, then write it to the primary node and propagates it to the read replicas.
+- Deployed within a VPC
+- Can be deployed to multiple Availability Zones (AZs)
+- Cluster has 1 primary node and multiple read replicas
+- Each node runs in a different AZ
+- Accessed via an endpoint
 
-## DAX Considerations
+## Node Roles
 
-- Primary Node handles writes, Read Replicas handle reads.
-- DAX can provide much faster read and reduce DynamoDB costs.
-- With DAX you can scale up or scale out.
+- Primary node handles reads/writes
+- Primary node propagates changes to the read replicas
+- Read replicas handle reads
 
-### When not to use DAX
+## Caches
 
-- DAX is not suitable for applications that require strong consistency read.
-- DAX is not suitable for write-heavy workloads.
+### Item cache
 
-### When to use DAX
+- Holds results of GetItem and BatchGetItem
+- Cache key is the item's full primary key: partition key, plus sort key if the table has one
 
-- Use DAX when you have read-heavy workloads and repeatedly access the same items.
+### Query cache
+
+- Holds results of Query and Scan operations
+- Parameters used in the query are stored as the cache key
+
+## Write and Cache-Miss Behavior
+
+- Uses a write-through caching strategy
+- Data is written to DynamoDB, then to the cache
+- On a cache miss, DAX fetches the data from DynamoDB. DAX then writes the fetched data to the primary node and propagates it to the read replicas
+
+## When to Use DAX
+
+- Read-heavy workloads
+- Workloads that repeatedly access the same items
+
+## When Not to Use DAX
+
+- Not suitable for applications that require strongly consistent reads
+- Not suitable for write-heavy workloads
