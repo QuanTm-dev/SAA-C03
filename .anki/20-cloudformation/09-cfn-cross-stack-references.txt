@@ -1,0 +1,8 @@
+#deck column:3
+#separator:Comma
+"[CFN Cross-Stack Refs] What do cross-stack references allow?","One stack referencing resources in another stack","SAA-C03::20 - CloudFormation::09 - CFN Cross Stack References"
+"[CFN Cross-Stack Refs] What is the default limitation of a stack's Output values?","Cannot be directly referenced in another stack","SAA-C03::20 - CloudFormation::09 - CFN Cross Stack References"
+"[CFN Cross-Stack Refs] How do you make a stack's Outputs visible to other stacks?","<b>Export</b> the Outputs","SAA-C03::20 - CloudFormation::09 - CFN Cross Stack References"
+"[CFN Cross-Stack Refs] What scope must an exported Output name be unique within?","<b>AWS account and region</b>","SAA-C03::20 - CloudFormation::09 - CFN Cross Stack References"
+"[CFN Cross-Stack Refs] Which function imports an exported value into another stack?","<b>Fn::ImportValue</b>","SAA-C03::20 - CloudFormation::09 - CFN Cross Stack References"
+"[CFN Cross-Stack Refs] When should you use cross-stack references?","Reuse resources across stacks without coupling lifecycles","SAA-C03::20 - CloudFormation::09 - CFN Cross Stack References"

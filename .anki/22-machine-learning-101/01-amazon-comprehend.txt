@@ -1,0 +1,11 @@
+#deck column:3
+#separator:Comma
+"[Amazon Comprehend] What type of service is it?","<b>Natural language processing</b> (NLP)","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] What technology does it use to analyze text?","<b>Machine learning</b>","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] What does it find in text?","<b>Insights and relationships</b>","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] What is its input?","<b>Text documents</b>","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] Which languages can input documents use?","Any <b>supported</b> language","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] Which is its output?","<b>Insights and relationships in the text</b>","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] Which models types can you use?","<b>Pre-trained models or custom models</b>","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] Which analysis mode suits small workloads?","<b>Real-time</b> analysis","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"
+"[Amazon Comprehend] Which analysis mode suits large workloads?","<b>Asynchronous batch</b> analysis","SAA-C03::22 - Machine Learning 101::01 - Amazon Comprehend"

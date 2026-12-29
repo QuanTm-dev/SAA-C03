@@ -1,0 +1,15 @@
+#deck column:3
+#separator:Comma
+"[Nested Stacks] What is the resource limit of a single CloudFormation stack?","<b>500 resources</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] How do you overcome the single stack resource limit?","<b>Break the template into multiple stacks</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] How many ways exist to create a multi-stack architecture in CloudFormation?","<b>2</b> (Nested Stacks and Cross-Stack References)","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What do nested stacks allow you to create?","<b>A stack as part of another stack</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What does using nested stacks let you break your template into?","<b>Smaller, reusable components</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What is a stack that contains and creates nested stacks called?","<b>Parent stack</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What can a parent stack pass to a nested stack?","<b>Parameters</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What can a nested stack provide back to the parent stack?","<b>Outputs</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What kind of resource is a nested stack in the parent stack?","<b>Normal logical resource</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] Which attribute controls creation order of nested stacks in the parent stack?","<b>DependsOn</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What do nested stacks reuse?","<b>Templates only</b> (contrast Cross-Stack References, which reuse actual resources)","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] What do Cross-Stack References reuse?","<b>Actual resources</b> (contrast Nested Stacks, which reuse templates only)","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"
+"[Nested Stacks] When should you use nested stacks?","When resources <b>share a lifecycle</b>","SAA-C03::20 - CloudFormation::08 - CFN Nested Stacks"

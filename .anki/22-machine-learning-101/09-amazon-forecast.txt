@@ -1,0 +1,8 @@
+#deck column:3
+#separator:Comma
+"[Amazon Forecast] What type of data does it forecast?","<b>Time series</b> data","SAA-C03::22 - Machine Learning 101::09 - Amazon Forecast"
+"[Amazon Forecast] What technology does it use to forecast?","<b>Machine learning</b>","SAA-C03::22 - Machine Learning 101::09 - Amazon Forecast"
+"[Amazon Forecast] What is its service management model?","<b>Fully managed</b>","SAA-C03::22 - Machine Learning 101::09 - Amazon Forecast"
+"[Amazon Forecast] What can be its input?","Historical data (sales data) and additional related data (weather data)","SAA-C03::22 - Machine Learning 101::09 - Amazon Forecast"
+"[Amazon Forecast] What does it output?","<b>Forecasts and Explanations of the forecasts</b>","SAA-C03::22 - Machine Learning 101::09 - Amazon Forecast"
+"[Amazon Forecast] When was it closed to new customers?","<b>July 29, 2024</b>","SAA-C03::22 - Machine Learning 101::09 - Amazon Forecast"

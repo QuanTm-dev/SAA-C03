@@ -1,0 +1,12 @@
+#deck column:3
+#separator:Comma
+"[DynamoDB Global Tables] What replication model do global tables provide?","Multi-master global replication","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] Where are global-table member tables created?","In multiple AWS Regions","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] Can each member table accept writes?","Yes","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] Is global-table replication synchronous by default?","No, it is asynchronous","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] How quickly does replication generally complete?","In less than a second","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] How are conflicting writes resolved by default?","Last writer wins","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] Where are strongly consistent reads supported after a write?","In the Region where the write occurred","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] What consistency do reads use by default in other Regions?","Eventually consistent","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] What availability benefit do global tables provide?","Global high availability","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"
+"[DynamoDB Global Tables] What application performance benefit can global tables provide?","Improved global performance","SAA-C03::21 - NoSQL Databases and DynamoDB::05 - DynamoDB Global Tables"

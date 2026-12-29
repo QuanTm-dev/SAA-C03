@@ -1,0 +1,13 @@
+#deck column:3
+#separator:Comma
+"[Amazon Polly] What does Polly turn text into?","<b>Lifelike speech</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] What category of products does Polly enable?","<b>Speech-enabled</b> products","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] What language translation capability does Polly provide?","<b>None</b> (e.g., no English to Spanish)","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] Which modes can Polly operate in?","<b>Standard TTS and Neural TTS</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] Which sounds more human-like: Standard or Neural TTS?","<b>Neural TTS</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] Which is computationally lighter: Standard or Neural TTS?","<b>Standard TTS</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] Why does Neural TTS sound more natural than Standard?","<b>More advanced</b> speech generation mechanism","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] What is the downside of Neural TTS versus Standard?","<b>Computationally heavier</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] Which output format is supported?","<b>MP3, OGG, and PCM</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] What does SSML stand for?","<b>Speech Synthesis Markup Language</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"
+"[Amazon Polly] What can SSML control?","<b>Pronunciation, volume, pitch, and speed</b>","SAA-C03::22 - Machine Learning 101::04 - Amazon Polly"

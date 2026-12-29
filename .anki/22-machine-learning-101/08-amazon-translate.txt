@@ -1,0 +1,11 @@
+#deck column:3
+#separator:Comma
+"[Amazon Translate] What kind of service is Amazon Translate?","<b>Text translation</b> service","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] What technology does it use to translate text?","<b>Machine learning</b>","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] Translation flow: What is step 1?","<b>Encoder</b> reads source text and outputs its meaning","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] Translation flow: After the encoder outputs the source text's meaning, what is the final step?","<b>Decoder</b> generates translated text from that meaning","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] In which language does the decoder generate text?","The <b>target language</b>","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] What mechanism does it use to understand context?","<b>Attention mechanism</b>","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] What does the attention mechanism help select?","The most <b>relevant source words</b>","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] How can the source language be identified without specifying it?","<b>Auto detection</b>","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"
+"[Amazon Translate] What can other AWS services and apps use it for in data processing workflows?","<b>Translating content</b>","SAA-C03::22 - Machine Learning 101::08 - Amazon Translate"

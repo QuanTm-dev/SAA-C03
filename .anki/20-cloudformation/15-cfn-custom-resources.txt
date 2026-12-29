@@ -1,0 +1,13 @@
+#deck column:3
+#separator:Comma
+"[CFN Custom Resources] What is the purpose of a custom resource?","Run <b>custom logic</b> during stack operations","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What gap do custom resources fill?","Functionality CloudFormation doesn't natively support","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What kind of steps can a custom resource add to a stack?","Extra <b>provisioning or configuration</b> steps","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What must the template provide when declaring a custom resource?","A <b>service token</b>","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What is a service token?","<b>ARN</b> of the endpoint that receives requests","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] Which events can CloudFormation send to the endpoint","<b>Create, Update, and Delete</b>","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What component performs the required logic for each event?","The <b>endpoint handler</b>","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What does the handler do after performing its logic?","Sends a <b>response</b> back to CloudFormation","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What optional content can the handler's response include?","<b>Data</b> attributes","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] How do you reference returned Data attributes in the template?","<b>!GetAtt</b>","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"
+"[CFN Custom Resources] What endpoint implementations are supported?","Amazon SNS topic and AWS Lambda","SAA-C03::20 - CloudFormation::15 - CFN Custom Resources"

@@ -1,0 +1,7 @@
+#deck column:3
+#separator:Comma
+"[CFN DependsOn] How does CloudFormation create, update and delete resources by default?","<b>In parallel</b>","SAA-C03::20 - CloudFormation::06 - CFN DependsOn"
+"[CFN DependsOn] What does CloudFormation try to determine automatically for resources?","<b>Dependency order</b> of resources","SAA-C03::20 - CloudFormation::06 - CFN DependsOn"
+"[CFN DependsOn] What does CloudFormation use to infer dependency order implicitly?","<b>References</b> between resources","SAA-C03::20 - CloudFormation::06 - CFN DependsOn"
+"[CFN DependsOn] What does the DependsOn attribute tell CloudFormation?","<b>Explicit dependency order</b> of resources","SAA-C03::20 - CloudFormation::06 - CFN DependsOn"
+"[CFN DependsOn] When is explicit DependsOn useful?","When CloudFormation <b>cannot determine order implicitly</b>","SAA-C03::20 - CloudFormation::06 - CFN DependsOn"

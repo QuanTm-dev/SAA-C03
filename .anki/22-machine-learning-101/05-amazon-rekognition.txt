@@ -1,0 +1,6 @@
+#deck column:3
+#separator:Comma
+"[Amazon Rekognition] What technology powers its analysis?","<b>Deep learning</b>","SAA-C03::22 - Machine Learning 101::05 - Amazon Rekognition"
+"[Amazon Rekognition] What media does it analyze?","<b>Images and videos</b>","SAA-C03::22 - Machine Learning 101::05 - Amazon Rekognition"
+"[Amazon Rekognition] What can it identify?","<b>Objects, people, text, activities, face detection/analysis/comparison</b>","SAA-C03::22 - Machine Learning 101::05 - Amazon Rekognition"
+"[Amazon Rekognition] Which service integration enables live video analysis?","<b>Kinesis Video Streams</b>","SAA-C03::22 - Machine Learning 101::05 - Amazon Rekognition"

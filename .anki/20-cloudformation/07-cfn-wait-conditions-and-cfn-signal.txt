@@ -1,0 +1,13 @@
+#deck column:3
+#separator:Comma
+"[Wait Conditions] Which CloudFormation feature do wait conditions operate similarly to?","<b>CreationPolicy</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What does a wait condition pause?","<b>Stack creation</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What must a wait condition receive before stack creation resumes?","<b>Specified number of success signals</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What other event ends a wait condition's pause besides enough signals?","<b>Timeout</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What type of resource is a wait condition?","<b>Logical resource</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What can a wait condition depend on?","<b>Other resources</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What can depend on a wait condition?","<b>Other resources</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] Which resource must be created before a wait condition?","<b>WaitConditionHandle</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What does a WaitConditionHandle generate?","<b>Presigned URL</b> for the cfn-signal command to send signals to","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] What is preferred over wait conditions for most situations?","<b>CreationPolicy</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"
+"[Wait Conditions] When should you use wait conditions instead of CreationPolicy?","<b>When you need to pass data back to the stack</b>","SAA-C03::20 - CloudFormation::07 - CFN Wait Conditions and CFN Signal"

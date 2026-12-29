@@ -1,0 +1,9 @@
+#deck column:3
+#separator:Comma
+"[Amazon Textract] What type of service is Textract?","<b>Machine learning (ML)</b> service","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"
+"[Amazon Textract] What kind of documents does Textract extract data from?","<b>Scanned</b> documents","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"
+"[Amazon Textract] What does Textract extract?","<b>Text and Handwriting</b>","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"
+"[Amazon Textract] Which input formats are supported?","<b>JPEG, PNG, PDF, or TIFF</b>","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"
+"[Amazon Textract] How is a single-page document processed?","<b>Synchronously</b>","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"
+"[Amazon Textract] How are multipage documents processed?","<b>Asynchronously</b>","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"
+"[Amazon Textract] Besides the content itself, what does Textract return about it?","<b>Metadata (e.g where the text is located on the page)</b>","SAA-C03::22 - Machine Learning 101::06 - Amazon Textract"

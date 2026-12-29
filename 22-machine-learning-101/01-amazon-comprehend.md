@@ -1,7 +1,7 @@
 # Amazon Comprehend
 
 - Amazon Comprehend is a natural language processing (NLP) service that uses machine learning to find insights and relationships in text.
-- Input: Documents (text) in any language.
+- Input: Documents (text) in any supported language.
 - Output: Insights and relationships in the text, such as:
   - Entity recognition (people, places, organizations, dates, quantities, etc.)
   - Key phrase extraction (important phrases in the text)

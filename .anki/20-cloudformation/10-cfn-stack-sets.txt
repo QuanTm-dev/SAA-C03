@@ -1,0 +1,14 @@
+#deck column:3
+#separator:Comma
+"[StackSets] Which CloudFormation feature deploys infrastructure across multiple accounts and Regions from one location?","<b>StackSets</b>","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What is a StackSet?","<b>Container</b> for stack instances","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What is a stack instance?","<b>Reference</b> to a stack in a target account and Region","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] How many accounts and Regions does each stack belong to?","<b>One account and one Region</b>","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What is the admin account?","Account that <b>creates and manages</b> the StackSet","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What is a target account?","Account where the <b>stack instance and stack are deployed</b>","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What role can a StackSet assume to deploy stack instances in target accounts?","<b>Self-managed or service-managed role</b>","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] Who creates a self-managed role?","<b>Users</b>, manually, in the target accounts (contrast service-managed: created by CloudFormation)","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] Who creates a service-managed role?","<b>CloudFormation</b>, automatically, in the target accounts (contrast self-managed: created by users)","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What does the concurrent accounts setting control?","Maximum number of accounts <b>deployed to at the same time</b>","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] What does failure tolerance control?","Maximum number of accounts that can <b>fail before CloudFormation stops</b> the deployment","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"
+"[StackSets] With Retain Stack true, what happens to the stack when its instance is removed from the StackSet?","Stack is <b>not deleted</b> in the target account","SAA-C03::20 - CloudFormation::10 - CFN Stack Sets"

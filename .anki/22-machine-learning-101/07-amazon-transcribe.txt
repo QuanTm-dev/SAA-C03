@@ -1,0 +1,9 @@
+#deck column:3
+#separator:Comma
+"[Amazon Transcribe] What type of service is Amazon Transcribe?","<b>Automatic speech recognition</b>","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"
+"[Amazon Transcribe] What conversion does it perform?","<b>Audio to text</b>","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"
+"[Amazon Transcribe] What technology powers its audio conversion?","<b>Machine learning models</b>","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"
+"[Amazon Transcribe] Which use case makes words in audio and video searchable?","<b>Full text indexing</b> of audio and video content","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"
+"[Amazon Transcribe] What can it generate to record a meeting?","<b>Meeting notes</b>","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"
+"[Amazon Transcribe] What can it generate to caption videos?","<b>Subtitles</b>","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"
+"[Amazon Transcribe] Which capability analyzes customer service calls?","<b>Call Analytics</b>","SAA-C03::22 - Machine Learning 101::07 - Amazon Transcribe"

@@ -1,0 +1,12 @@
+#deck column:3
+#separator:Comma
+"[Deletion Policy] What does DeletionPolicy specify?","Physical resource handling on logical resource deletion","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] How many types of deletion policies are there?","3: Delete, Retain, Snapshot, RetainExceptOnCreate","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] What is the default DeletionPolicy?","<b>Delete</b>","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] What does the Delete policy do?","CloudFormation deletes the physical resource","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] What does the Retain policy do?","CloudFormation keeps the physical resource","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] What does the Snapshot policy do?","Creates a snapshot before deleting the resource","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] Which resources can the Snapshot policy apply to?","Resources that support snapshots (e.g., Amazon RDS)","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] How does RetainExceptOnCreate behave during stack operations?","Like Retain","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] What does RetainExceptOnCreate do if the creating operation rolls back?","Deletes the resource","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"
+"[Deletion Policy] How does resource replacement treat DeletionPolicy?","Replacement ignores DeletionPolicy","SAA-C03::20 - CloudFormation::11 - CFN Deletion Policy"

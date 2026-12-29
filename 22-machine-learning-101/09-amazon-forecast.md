@@ -4,3 +4,4 @@
 - Example: Predicting product demand.
 - Input: Historical data, such as sales data, and additional related data, such as product information or weather data.
 - Output: Forecasts and explanations of the forecasts.
+- Closed to new customers on July 29, 2024

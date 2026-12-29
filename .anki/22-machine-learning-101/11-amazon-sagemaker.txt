@@ -1,0 +1,12 @@
+#deck column:3
+#separator:Comma
+"[Amazon SageMaker] What is its management model?","<b>Fully managed</b>","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What are the model stages it supports?","<b>Build, train, and deploy</b>","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What is SageMaker Studio?","An <b>IDE</b> for machine learning","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What is a SageMaker Domain?","<b>Logical grouping</b> of SageMaker Studio resources","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What container technology provides the environment for ML code?","<b>Docker</b> containers","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What do SageMaker containers provide to run ML code?","Required <b>environment and dependencies</b>","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What does SageMaker create once a model is deployed?","An <b>endpoint</b>","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What does your application call to use a deployed model?","The SageMaker <b>endpoint</b>","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What is the charge for SageMaker itself?","<b>No cost</b> (created resources are billed)","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"
+"[Amazon SageMaker] What do you pay for when using SageMaker?","The <b>resources it creates</b>","SAA-C03::22 - Machine Learning 101::11 - Amazon SageMaker"

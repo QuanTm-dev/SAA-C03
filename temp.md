@@ -1,60 +1,48 @@
-# Redshift Architecture
+# Amazon Comprehend
 
 ## Overview
 
-- Column-based data warehousing product within AWS — data is stored in columns instead of rows
-- Petabyte-scale
-- Uses SQL-like syntax for querying
-- Supports standard JDBC and ODBC drivers (standard SQL database drivers) for connecting
+- Natural language processing (NLP) service
+- Uses machine learning to find insights and relationships in text
 
-## OLAP vs OLTP
+## Input
 
-- Redshift is an OLAP (Online Analytical Processing) database
-- OLAP is used for analytical queries and reporting
-- OLTP (Online Transaction Processing) is used for transactional operations, e.g. processing orders and payments
+- Documents (text)
+- Must be in a supported language
 
-## Deployment Model
+## Output
 
-- Not serverless — you are provided a cluster of nodes (a server)
-- Provisioning the cluster takes time, unlike Athena
-- Runs in one AZ by default
+- Returns insights and relationships found in the text
 
-## Cluster Architecture
+## Analysis Capabilities
 
-- Two node types: leader node and compute node
+### Entity Recognition
 
-### Leader Node
+- Identifies entities such as people, places, organizations, dates and quantities
 
-- Plans and coordinates queries
-- Aggregates results from the compute nodes
+### Key Phrase Extraction
 
-### Compute Node
+- Extracts important phrases from the text
 
-- Executes queries assigned by the leader node
-- Returns results to the leader node
-- Partitioned into slices
-- Each slice has its own memory and disk space
+### Language Detection
 
-## Querying Data
+- Detects the language of the text
 
-- Data generally needs to be loaded into Redshift before it can be queried
-- Redshift Spectrum queries data in S3 without loading it into Redshift
-- Federated Query queries data in other databases (e.g. RDS, Aurora) without loading it into Redshift
+### PII Detection
 
-## Loading Data
+- Detects Personally Identifiable Information (PII) in the text
+- Examples include names, addresses and phone numbers
 
-- Firehose or DMS can be used to load data into Redshift
+### Sentiment Analysis
 
-## Networking
+- Classifies sentiment as positive, negative, neutral or mixed
 
-- Enhanced VPC Routing routes traffic between the cluster and other AWS services through your VPC
-- Without it, traffic uses the default public internet path
+## Models
 
-## High Availability and Backups
+- Can use pre-trained models
+- Can use custom models trained on your own data
 
-- Data in each compute node is replicated to another compute node in the cluster for high availability
-- Backups can be taken automatically or manually
-- Backups are stored in S3
-- Automated backups have a retention period
-- Manual backups can be retained indefinitely
-- Snapshots are incremental. Only data changed since the last snapshot is saved
+## Processing Modes
+
+- **Real-time analysis:** for small workloads
+- **Asynchronous batch analysis:** for large workloads

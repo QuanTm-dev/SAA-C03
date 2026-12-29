@@ -1,0 +1,8 @@
+#deck column:3
+#separator:Comma
+"[cfn-hup] When does cfn-init run?","<b>Only once</b>, at instance launch","SAA-C03::20 - CloudFormation::13 - Cfn Hup"
+"[cfn-hup] What happens to cfn-init when you update the stack and resource metadata?","<b>It does not run again</b>","SAA-C03::20 - CloudFormation::13 - Cfn Hup"
+"[cfn-hup] What is cfn-hup?","A <b>daemon</b> that runs on the instance","SAA-C03::20 - CloudFormation::13 - Cfn Hup"
+"[cfn-hup] What does cfn-hup periodically check?","<b>Resource metadata</b> for changes","SAA-C03::20 - CloudFormation::13 - Cfn Hup"
+"[cfn-hup] What does cfn-hup do when it detects a metadata change?","Runs <b>configurable actions</b>","SAA-C03::20 - CloudFormation::13 - Cfn Hup"
+"[cfn-hup] What is a common cfn-hup action?","<b>Re-running cfn-init</b>","SAA-C03::20 - CloudFormation::13 - Cfn Hup"

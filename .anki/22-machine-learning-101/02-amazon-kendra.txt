@@ -1,0 +1,11 @@
+#deck column:3
+#separator:Comma
+"[Amazon Kendra] What kind of service is Kendra?","<b>Intelligent search</b> service","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] What technology powers Kendra's search?","<b>Machine learning</b> (ML)","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] What interaction is Kendra designed to mimic?","Interacting with a <b>human expert</b>","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] In what form can users ask Kendra questions?","<b>Natural language</b>","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] Where does Kendra retrieve answers from?","<b>Data sources</b>","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] What is an index?","<b>Searchable data</b> organized for quick retrieval","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] What is a data source?","<b>Origin of data</b> Kendra indexes and searches","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] How can data source indexing run?","On a <b>schedule</b> or on-demand","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"
+"[Amazon Kendra] What data sources category are supported?","<b>Structured (e.g., relational databases) or unstructured (e.g., documents, web pages)</b>","SAA-C03::22 - Machine Learning 101::02 - Amazon Kendra"

@@ -1,0 +1,17 @@
+#deck column:3
+#separator:Comma
+"[DynamoDB Streams] What does a stream capture?","<b>Item-level changes</b> made to a table","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] In what order are changes stored in the stream?","<b>Chronologically</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] How long are stream records retained?","Up to <b>24 hours</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which AWS service does a stream use under the hood?","<b>Kinesis Streams</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] At what level must a stream be enabled?","<b>Per table</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] What operation types are recorded?","<b>Insert, Update, and Delete</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] What does a view type define?","What information is written to the stream for each change","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which view type writes only the modified item's key attributes?","<b>KEYS_ONLY</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which view type writes the entire item as it appears after modification?","<b>NEW_IMAGE</b> (contrast OLD_IMAGE: item before modification)","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which view type writes the entire item as it appeared before modification?","<b>OLD_IMAGE</b> (contrast NEW_IMAGE: item after modification)","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which view type writes both the new and old images of the item?","<b>NEW_AND_OLD_IMAGES</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] What role does Lambda play when consuming a stream?","<b>Serverless database trigger</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which Lambda trigger use case involves counting the items in a table?","<b>Data aggregation</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which Lambda trigger use case involves emailing when a new item is added?","<b>Messaging and notifications</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"
+"[DynamoDB Streams] Which Lambda trigger use case relates to reports?","<b>Reporting and analytics</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::04 - DynamoDB Streams and Lambda Triggers"

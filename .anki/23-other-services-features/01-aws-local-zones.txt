@@ -1,0 +1,10 @@
+#deck column:3
+#separator:Comma
+"[AWS Local Zones] What is a Local Zone?","An AWS <b>infrastructure deployment</b>","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] What do they place Local Zone closer to?","<b>Large population centers</b>","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] How widely do AWS services support them?","<b>Not all</b> services, some have limited functionality","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] Which dedicated network connectivity service do they support?","<b>Direct Connect</b>","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] What is the Region a Local Zone links to called?","The <b>parent Region</b>","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] What does the parent Region link let you access?","<b>AWS services in that Region</b>","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] How can an existing VPC use a Local Zone?","Treat Local Zone as the VPC extension","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"
+"[AWS Local Zones] What built-in resiliency do they have?","<b>None</b>","SAA-C03::23 - Other Services Features::01 - AWS Local Zones"

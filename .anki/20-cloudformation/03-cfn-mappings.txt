@@ -1,0 +1,6 @@
+#deck column:3
+#separator:Comma
+"[CFN Mappings] What key does a mapping typically start with?","<b>Top-level key</b>","SAA-C03::20 - CloudFormation::03 - CFN Mappings"
+"[CFN Mappings] What key follows the top-level key in a mapping?","<b>Second-level key</b>","SAA-C03::20 - CloudFormation::03 - CFN Mappings"
+"[CFN Mappings] Which function extracts a value from a mapping?","<b>Fn::FindInMap</b>","SAA-C03::20 - CloudFormation::03 - CFN Mappings"
+"[CFN Mappings] When does Fn::FindInMap extract the mapping value?","<b>When the stack is created or updated</b>","SAA-C03::20 - CloudFormation::03 - CFN Mappings"

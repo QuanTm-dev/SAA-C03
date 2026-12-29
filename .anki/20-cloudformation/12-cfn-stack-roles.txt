@@ -1,0 +1,9 @@
+#deck column:3
+#separator:Comma
+"[Stack Roles] By default, whose permissions does CloudFormation use for stack operations?","The <b>user creating or updating the stack</b> (contrast: stack role)","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"
+"[Stack Roles] What stack-level permissions does the user need by default?","<b>Create, update, or delete</b> the stack","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"
+"[Stack Roles] Besides the stack itself, what else does the user need permissions on by default?","The <b>physical resources</b> the stack manages","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"
+"[Stack Roles] What problem do stack roles solve?","Users need stack create/update <b>without full permissions on underlying resources</b>","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"
+"[Stack Roles] What is a stack role?","An <b>IAM role</b> that CloudFormation assumes for stack operations","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"
+"[Stack Roles] What permission must the caller have to pass a stack role to CloudFormation?","<b>PassRole</b>","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"
+"[Stack Roles] Besides PassRole, what else must the caller have to create the resources from a stack?","Permissions required to <b>create or update the stack</b>","SAA-C03::20 - CloudFormation::12 - CFN Stack Roles"

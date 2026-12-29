@@ -1,0 +1,12 @@
+#deck column:3
+#separator:Comma
+"[Fraud Detector] What is its service management model?","<b>Fully managed</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] What technology does it use to identify fraud?","<b>Machine learning</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] What does it identify?","<b>Potentially fraudulent online activities</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] What past information does it take as input?","<b>Historical data</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] Besides historical data, what else is input?","<b>The event being evaluated</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] What is its output?","<b>Fraud scores</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] What do you create to act on fraud scores?","<b>Rules</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] Which model type targets hijacked user accounts?","<b>Account Takeover</b>","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] Which model type suits entities with little historical data?","<b>Online Fraud Insights</b> (e.g. new customer sign-up)","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"
+"[Fraud Detector] Which model type suits entities with interaction history?","<b>Transaction Fraud Insights</b> (e.g. existing customer purchases)","SAA-C03::22 - Machine Learning 101::10 - Amazon Fraud Detector"

@@ -1,0 +1,12 @@
+#deck column:3
+#separator:Comma
+"[DynamoDB TTL] What does TTL define for each item?","A <b>timestamp</b> marking when the item is no longer needed","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] What happens to items once their TTL timestamp expires?","<b>Deleted automatically</b> from the table","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] At what level is TTL enabled?","<b>Per table</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] What must you specify when enabling TTL?","The <b>attribute</b> storing each item's expiration timestamp","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] What format does the TTL timestamp use?","<b>Seconds</b> since the epoch (Unix time)","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] What does the first TTL background process do?","Scans for expired items and <b>marks them for deletion</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] What does the second TTL background process do?","Scans for items marked for deletion and <b>removes them</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] What is the impact of TTL deletes on table performance?","<b>None</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] How are TTL deletes treated for RCU/WCU?","<b>Not consumed or charged</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"
+"[DynamoDB TTL] Which feature receives TTL delete operations?","<b>DynamoDB Streams</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::07 - DynamoDB TTL"

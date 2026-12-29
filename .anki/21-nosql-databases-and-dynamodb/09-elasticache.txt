@@ -1,0 +1,18 @@
+#deck column:3
+#separator:Comma
+"[ElastiCache] What type of service is ElastiCache?","<b>Managed in-memory cache</b> service","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] Which engine does ElastiCache support alongside Redis?","<b>Memcached</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What kind of workload does ElastiCache cache data for?","<b>Read-heavy</b> workloads with low latency requirements","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] Session data for which type of application can ElastiCache store?","<b>Stateless</b> applications","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What does ElastiCache reduce on the database?","<b>Database load</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What cost benefit does ElastiCache bring to the database?","<b>Cost savings</b> on the database","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What does ElastiCache improve for the application?","Application <b>performance</b>","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What data structures does Memcached support?","<b>Only simple</b> data structures (contrast Redis complex structures)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What replication support does Memcached have?","<b>None</b> (contrast Redis Multi-AZ replication)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What backup support does Memcached have?","<b>None</b> (contrast Redis backup and restore)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] Which engine supports multi-threading?","<b>Memcached</b> (not Redis)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] Memcached multi-threading can improve performance for which workload?","<b>Read-heavy</b> workloads","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What data structures does Redis support?","<b>Complex</b> data structures (contrast Memcached simple only)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What replication does Redis support?","<b>Multi-AZ</b> replication (contrast Memcached none)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] What backup capability does Redis support?","<b>Backup and restore</b> (contrast Memcached none)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"
+"[ElastiCache] Which engine supports transactions?","<b>Redis</b> (not Memcached)","SAA-C03::21 - NoSQL Databases and DynamoDB::09 - ElastiCache"

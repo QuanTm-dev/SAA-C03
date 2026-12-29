@@ -1,0 +1,14 @@
+#deck column:3
+#separator:Comma
+"[Amazon Lex] What kind of interfaces is Lex used to build?","<b>Conversational</b> interfaces","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What type of inputs can Lex conversational interfaces use?","<b>Voice and text</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] Which Lex capability converts speech to text?","<b>ASR</b> (speech recognition; contrast NLU)","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What does ASR stand for?","<b>Automatic Speech Recognition</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] Which Lex capability recognizes the intent of text?","<b>NLU</b> (understands meaning; contrast ASR)","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What does NLU stand for?","<b>Natural Language Understanding</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] Besides recognizing intent, what does NLU do with text?","Extracts <b>relevant information</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] Which conversational program is Lex good for building?","<b>Chatbots, virtual assistants</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What component interacts with users through voice or text?","<b>Bot</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What does an intent represent?","An <b>action</b> a user wants to perform","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What is a phrase a user says to express an intent?","<b>Utterance</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"
+"[Amazon Lex] What are the parameters required to fulfill an intent?","<b>Slots</b>","SAA-C03::22 - Machine Learning 101::03 - Amazon Lex"

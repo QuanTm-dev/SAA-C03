@@ -1,0 +1,6 @@
+#deck column:3
+#separator:Comma
+"[CFN Parameters] What do template and pseudo parameters provide to a template?","<b>Input</b>","SAA-C03::20 - CloudFormation::01 - CFN Template and Pseudo Parameters"
+"[CFN Parameters] What can parameter input influence?","<b>Which resources are provisioned and the configuration of those resources</b>","SAA-C03::20 - CloudFormation::01 - CFN Template and Pseudo Parameters"
+"[CFN Parameters] Which parameter type is injected and made available by AWS?","<b>Pseudo parameters</b> (contrast template parameters, which are user made)","SAA-C03::20 - CloudFormation::01 - CFN Template and Pseudo Parameters"
+"[CFN Parameters] Which parameter type is user made?","<b>Template parameters</b> (contrast pseudo parameters, which AWS injects)","SAA-C03::20 - CloudFormation::01 - CFN Template and Pseudo Parameters"
